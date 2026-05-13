@@ -39,6 +39,14 @@ python app.py
 
 5. Open the browser at `http://localhost:5000`
 
+outputs:
+<img width="941" height="912" alt="Screenshot 2026-05-13 235421" src="https://github.com/user-attachments/assets/9f1934b0-ebb6-4cc2-8c77-95493ab79e78" />
+<img width="1919" height="916" alt="Screenshot 2026-05-13 235542" src="https://github.com/user-attachments/assets/a5f00ae0-2d41-43a4-acd5-7d279987aeaf" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3d963fcf-3b83-428a-9f5a-ea42a637c0f5" />
+
+
+
+
 ## Notes
 
 The project uses the dataset schema from the notebook, including `Churn Label`, `Tenure Months`, and `Monthly Charges`.
